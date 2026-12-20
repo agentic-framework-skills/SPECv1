@@ -39,6 +39,24 @@ The skill is a self-contained system prompt in [`SPECv1/SKILL.md`](SPECv1/SKILL.
 
 ---
 
+## Architecture diagram
+
+```text
+ WHAT <product concept> ─▶ INIT ─▶ 11 specification folders
+ ┌──────────────────────────────────────────────────────────────┐
+ │ 01 vision ─▶ 02 PRD ─▶ 03 architecture ─▶ 04 ADRs ─▶        │
+ │ 05 FR/NFR ─▶ 06 schemas ─▶ 07 SDLC ─▶ 08 conventions ─▶     │
+ │ 09 housekeeping ─▶ 10 script helpers ─▶ 11 implementation   │
+ │        (RFC 2119 normative text embedded in the skill)       │
+ └──────────────────────────────────────────────────────────────┘
+        │
+        ▼
+ Dedicated specs repository + AUDIT (integrity · reliability ·
+ consistency · drift) ─▶ AUDIT-REPORT.md
+```
+
+---
+
 ## Usage
 
 ```
